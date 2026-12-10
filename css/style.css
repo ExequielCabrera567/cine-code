@@ -1,30 +1,36 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-:root{
-    --color-principal: #ff3e3e;
-    --gradiente: linear-gradient(45deg, #ff3e3e, #7a0000);
-    --gold-color: #d4af37;
-    --background: #0f1115;
-    --bg-card: #2a2e37;
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --color-principal: #ff3e3e;
+  --gradiente: linear-gradient(45deg, #ff3e3e, #7a0000);
+  --gold-color: #d4af37;
+  --background: #0f1115;
+  --bg-card: #2a2e37;
 }
-body{
-    font-family: "Montserrat", sans-serif;
+body {
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
 }
-.navbar-background{
-    background-color: rgba(0, 0, 0, 0.90);
+main {
+  flex-grow: 1;
 }
-.navbar-logo{
-    font-family: "Bebas Neue", sans-serif;
-    font-size: 2.2rem;
-    letter-spacing: 3px;
-background: var(--gradiente);
-background-clip: text;
--webkit-text-fill-color: transparent;
+.navbar-background {
+  background-color: rgba(0, 0, 0, 0.9);
 }
-.footer-logo{
-        font-family: "Bebas Neue", sans-serif;
-    font-size: 1.8rem;
-    letter-spacing: 3px;
+.navbar-logo {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 3px;
+  background: var(--gradiente);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
-.icono{
-    width: 2.2rem;
+.footer-logo {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 3px;
+}
+.icono {
+  width: 2.2rem;
 }
