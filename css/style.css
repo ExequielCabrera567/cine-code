@@ -26,6 +26,13 @@ main {
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+#carruselPeliculas{
+  height: 50vh;
+  img{
+    height: 50vh;
+    object-fit: cover;
+  }
+}
 .footer-logo {
   font-family: "Bebas Neue", sans-serif;
   font-size: 1.8rem;
@@ -33,4 +40,22 @@ main {
 }
 .icono {
   width: 2.2rem;
+}
+@media (width >= 768px){
+#carruselPeliculas{
+  height: 70vh;
+  img{
+    height: 70vh;
+    object-fit: cover;
+  }
+}
+}
+@media (width >= 992px){
+#carruselPeliculas{
+  height: 80vh;
+  img{
+    height: 80vh;
+    object-fit: cover;
+  }
+}
 }
