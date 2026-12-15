@@ -90,17 +90,29 @@
             alt="Portada pelicula Michael Jackson"
           />
           <div
-            class="carousel-caption d-none d-md-block bg-black bg-opacity-75 rounded-4 text-start"
+            class="carousel-caption d-md-block bg-black bg-opacity-75 rounded-4 text-start"
           >
             <span class="badge bg-danger mb-3">GRAN ESTRENO</span>
             <h5 class="text-uppercase titulo-pelicula">Michael Jackson</h5>
-            <p class="text-white">
+            <p class="d-none d-md-block text-white">
               Descubrí el fenómeno global que cambió la música para siempre.
               Estreno exclusivo en Cine Code
             </p>
-            <div>
-              <button type="button" class="btn boton-gradiente-banner">Reservar Butacas</button>
-              <button type="button" class="btn btn-outline-light"><i class="bi bi-play-fill"></i> VER TRAILER</button>
+            <div class="d-flex flex-column flex-md-row">
+              <button
+                type="button"
+                class="btn d-none d-md-block boton-gradiente-banner"
+              >
+                Reservar Butacas
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline-light"
+                data-bs-toggle="modal"
+                data-bs-target="#trailerPeliculaMJ"
+              >
+                <i class="bi bi-play-fill"></i> VER TRAILER
+              </button>
             </div>
           </div>
         </div>
@@ -152,6 +164,49 @@
         </button>
       </section>
     </main>
+    <!-- modal mj -->
+    <div
+      class="modal fade"
+      id="trailerPeliculaMJ"
+      tabindex="-1"
+      aria-labelledby="trailerPeliculaMJLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="trailerPeliculaMJLabel">
+              Trailer: Michael Jackson
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <iframe class="w-100"
+              height="500"
+              src="https://www.youtube.com/embed/iVJaujA54Y8?si=pB0zxljjWVBr-RT1"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
     <footer class="bg-dark-subtle py-5">
       <section class="container">
         <div class="row">
