@@ -46,6 +46,9 @@ main {
   font-size: 1.3rem;
   letter-spacing: 1px;
 }
+.titulo2{
+  color: var(--color-principal);
+}
 .tarjeta-cartelera {
   position: relative;
   background-color: var(--bg-card);
