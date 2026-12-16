@@ -26,30 +26,36 @@ main {
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-#carruselPeliculas{
+#carruselPeliculas {
   height: 50vh;
-  img{
+  img {
     height: 50vh;
     object-fit: cover;
   }
 }
-.titulo-pelicula{
+.titulo-pelicula {
   font-family: "Bebas Neue", sans-serif;
   font-size: 3rem;
   color: white;
   letter-spacing: 2px;
   font-weight: 800;
 }
-.boton-gradiente-banner{
+.boton-gradiente-banner {
   background: var(--gradiente);
   font-family: "Bebas Neue", sans-serif;
   font-size: 1.3rem;
   letter-spacing: 1px;
 }
-.tarjeta-cartelera{
+.tarjeta-cartelera {
   position: relative;
   background-color: var(--bg-card);
-  .tarjeta-badge{
+  transition: all 0.4s ease;
+  &:hover {
+    box-shadow: 0px 10px 35px rgb(168, 70, 70);
+    border: 1px solid rgb(168, 70, 70);
+    transform: translateY(-5px);
+  }
+  .tarjeta-badge {
     position: absolute;
     top: 15px;
     right: 15px;
@@ -58,6 +64,11 @@ main {
     border-radius: 5px;
     color: white;
     font-weight: 700;
+  }
+  .titulo-card{
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 3px;
+    font-size: 2rem;
   }
 }
 .footer-logo {
@@ -68,21 +79,21 @@ main {
 .icono {
   width: 2.2rem;
 }
-@media (width >= 768px){
-#carruselPeliculas{
-  height: 70vh;
-  img{
+@media (width >= 768px) {
+  #carruselPeliculas {
     height: 70vh;
-    object-fit: cover;
+    img {
+      height: 70vh;
+      object-fit: cover;
+    }
   }
 }
-}
-@media (width >= 992px){
-#carruselPeliculas{
-  height: 80vh;
-  img{
+@media (width >= 992px) {
+  #carruselPeliculas {
     height: 80vh;
-    object-fit: cover;
+    img {
+      height: 80vh;
+      object-fit: cover;
+    }
   }
-}
 }
