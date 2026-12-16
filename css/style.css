@@ -46,6 +46,20 @@ main {
   font-size: 1.3rem;
   letter-spacing: 1px;
 }
+.tarjeta-cartelera{
+  position: relative;
+  background-color: var(--bg-card);
+  .tarjeta-badge{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: var(--color-principal);
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    font-weight: 700;
+  }
+}
 .footer-logo {
   font-family: "Bebas Neue", sans-serif;
   font-size: 1.8rem;
