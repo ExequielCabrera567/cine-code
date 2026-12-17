@@ -74,6 +74,9 @@ main {
     font-size: 2rem;
   }
 }
+.precio{
+  color: var(--gold-color);
+}
 .footer-logo {
   font-family: "Bebas Neue", sans-serif;
   font-size: 1.8rem;
